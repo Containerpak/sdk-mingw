@@ -4,7 +4,7 @@
   "name": "MinGW SDK",
   "description": "MinGW-w64 C and C++ cross-compilers for 32-bit and 64-bit Windows targets.",
   "version": "13.2.0",
-  "image": "ghcr.io/containerpak/sdk-mingw@sha256:12fd20a3c93928c443a7950b0021b39b1726adfded74c8f87100775cb8336bdf",
+  "image": "ghcr.io/containerpak/sdk-mingw@sha256:92d9473c2b73d977dbb0677b98ae56ad646cf0950baa7744be591760c28c1fe2",
   "binaries": [
     "/usr/bin/i686-w64-mingw32-gcc",
     "/usr/bin/i686-w64-mingw32-g++",
